@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maldonadotreeservice.com/sitemap.xml
